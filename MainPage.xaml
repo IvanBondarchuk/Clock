@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:drawables="clr-namespace:Clock.Drawables"
+             x:Class="Clock.MainPage">
+
+
+    <ContentPage.Resources>
+        <drawables:ClockDrawable x:Key="clockDrawable"/>
+    </ContentPage.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <GraphicsView Drawable="{StaticResource clockDrawable}"
+              x:Name="ClockView"
+                      Grid.Column="0"
+                      Grid.Row="0"
+                      Grid.RowSpan="2"/>
+        
+    </Grid>
+    
+
+</ContentPage>
